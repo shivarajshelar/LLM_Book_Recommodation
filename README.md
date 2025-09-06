@@ -53,7 +53,7 @@ pip install -r requirements.txt
 3. Run the notebook:
 
 ```bash
-jupyter lab  
+jupyter nootebook
 Open `llm-book-recommedation.ipynb` and run the cells.
 
 ```
